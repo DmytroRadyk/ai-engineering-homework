@@ -1,0 +1,14 @@
+[
+  ["I cannot remember my credentials. How do I get back in?",["05"]],
+  ["My old phone is gone and I need the second verification step.",["06"]],
+  ["The money was taken two times.",["01"]],
+  ["How can I stop alerts while I am asleep?",["23"]],
+  ["E-912",["14"]],
+  ["HTTP 503",["10"]],
+  ["VAT invoice",["03"]],
+  ["personal information archive",["20"]],
+  ["A new teammate's join link is too old.",["16"]],
+  ["Make another administrator responsible for our team.",["17"]],
+  ["How can I remove my private information?",["19"]],
+  ["CSV export timeout",["11"]]
+]

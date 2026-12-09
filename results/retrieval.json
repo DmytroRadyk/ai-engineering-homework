@@ -1,0 +1,274 @@
+{
+  "model": "all-minilm",
+  "dimension": 384,
+  "k": 3,
+  "documents": 24,
+  "metrics": {
+    "cosine": {
+      "recall_at_k": 1.0,
+      "mrr_at_k": 1.0,
+      "median_search_ms": 0.4924000022583641
+    },
+    "keyword": {
+      "recall_at_k": 0.75,
+      "mrr_at_k": 0.7083333333333334,
+      "median_search_ms": 0.03855000250041485
+    }
+  },
+  "queries": [
+    {
+      "query": "I cannot remember my credentials. How do I get back in?",
+      "gold": [
+        "05"
+      ],
+      "cosine": {
+        "top": [
+          "05",
+          "06",
+          "09"
+        ],
+        "search_ms": 0.8462999976472929
+      },
+      "keyword": {
+        "top": [
+          "12",
+          "14",
+          "15"
+        ],
+        "search_ms": 0.0813999940874055
+      }
+    },
+    {
+      "query": "My old phone is gone and I need the second verification step.",
+      "gold": [
+        "06"
+      ],
+      "cosine": {
+        "top": [
+          "06",
+          "19",
+          "05"
+        ],
+        "search_ms": 0.6346000009216368
+      },
+      "keyword": {
+        "top": [
+          "03",
+          "01",
+          "05"
+        ],
+        "search_ms": 0.08569999772589654
+      }
+    },
+    {
+      "query": "The money was taken two times.",
+      "gold": [
+        "01"
+      ],
+      "cosine": {
+        "top": [
+          "01",
+          "08",
+          "02"
+        ],
+        "search_ms": 0.6007999909343198
+      },
+      "keyword": {
+        "top": [
+          "20",
+          "11",
+          "03"
+        ],
+        "search_ms": 0.05190000229049474
+      }
+    },
+    {
+      "query": "How can I stop alerts while I am asleep?",
+      "gold": [
+        "23"
+      ],
+      "cosine": {
+        "top": [
+          "23",
+          "07",
+          "12"
+        ],
+        "search_ms": 0.4533000028459355
+      },
+      "keyword": {
+        "top": [
+          "16",
+          "23"
+        ],
+        "search_ms": 0.028800001018680632
+      }
+    },
+    {
+      "query": "E-912",
+      "gold": [
+        "14"
+      ],
+      "cosine": {
+        "top": [
+          "14",
+          "03",
+          "20"
+        ],
+        "search_ms": 0.5057999951532111
+      },
+      "keyword": {
+        "top": [
+          "14"
+        ],
+        "search_ms": 0.019799990695901215
+      }
+    },
+    {
+      "query": "HTTP 503",
+      "gold": [
+        "10"
+      ],
+      "cosine": {
+        "top": [
+          "10",
+          "20",
+          "14"
+        ],
+        "search_ms": 0.47900000936351717
+      },
+      "keyword": {
+        "top": [
+          "10"
+        ],
+        "search_ms": 0.021100000594742596
+      }
+    },
+    {
+      "query": "VAT invoice",
+      "gold": [
+        "03"
+      ],
+      "cosine": {
+        "top": [
+          "03",
+          "01",
+          "02"
+        ],
+        "search_ms": 0.4721000004792586
+      },
+      "keyword": {
+        "top": [
+          "03"
+        ],
+        "search_ms": 0.020000006770715117
+      }
+    },
+    {
+      "query": "personal information archive",
+      "gold": [
+        "20"
+      ],
+      "cosine": {
+        "top": [
+          "20",
+          "19",
+          "18"
+        ],
+        "search_ms": 0.46999999904073775
+      },
+      "keyword": {
+        "top": [
+          "20",
+          "19"
+        ],
+        "search_ms": 0.02130000211764127
+      }
+    },
+    {
+      "query": "A new teammate's join link is too old.",
+      "gold": [
+        "16"
+      ],
+      "cosine": {
+        "top": [
+          "16",
+          "17",
+          "14"
+        ],
+        "search_ms": 0.4625000001396984
+      },
+      "keyword": {
+        "top": [
+          "16",
+          "05",
+          "01"
+        ],
+        "search_ms": 0.034900003811344504
+      }
+    },
+    {
+      "query": "Make another administrator responsible for our team.",
+      "gold": [
+        "17"
+      ],
+      "cosine": {
+        "top": [
+          "17",
+          "15",
+          "09"
+        ],
+        "search_ms": 0.440800009528175
+      },
+      "keyword": {
+        "top": [
+          "17",
+          "09",
+          "01"
+        ],
+        "search_ms": 0.04220000118948519
+      }
+    },
+    {
+      "query": "How can I remove my private information?",
+      "gold": [
+        "19"
+      ],
+      "cosine": {
+        "top": [
+          "19",
+          "20",
+          "09"
+        ],
+        "search_ms": 0.7151999889174476
+      },
+      "keyword": {
+        "top": [
+          "19",
+          "16",
+          "20"
+        ],
+        "search_ms": 0.056500008213333786
+      }
+    },
+    {
+      "query": "CSV export timeout",
+      "gold": [
+        "11"
+      ],
+      "cosine": {
+        "top": [
+          "11",
+          "08",
+          "10"
+        ],
+        "search_ms": 0.8505000005243346
+      },
+      "keyword": {
+        "top": [
+          "11"
+        ],
+        "search_ms": 0.04700000863522291
+      }
+    }
+  ]
+}

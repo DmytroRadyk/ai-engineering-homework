@@ -1,0 +1,156 @@
+{
+  "settings": {
+    "provider": "ollama",
+    "model": "qwen2.5-0.5b-homework",
+    "prompt": "v2",
+    "temperature": 0,
+    "seed": 42,
+    "max_output_tokens": 64
+  },
+  "metrics": {
+    "n": 12,
+    "median_ms": 309.5,
+    "p95_ms": 332.3,
+    "input_tokens": 2582,
+    "output_tokens": 194,
+    "billed_usd": 0.0,
+    "valid": 7,
+    "category_ok": 1,
+    "ticket_ok": 7,
+    "joint": 1
+  },
+  "cases": [
+    {
+      "id": "01",
+      "raw": "{\"category\":\"technical\",\"ticket\":\"TKT-1042\"}",
+      "ms": 303.3,
+      "input_tokens": 215,
+      "output_tokens": 16,
+      "valid": true,
+      "category_ok": false,
+      "ticket_ok": true,
+      "joint": false
+    },
+    {
+      "id": "02",
+      "raw": "{\"category\":\"technical\",\"ticket\":\"TKT-2081\"}",
+      "ms": 313.6,
+      "input_tokens": 216,
+      "output_tokens": 16,
+      "valid": true,
+      "category_ok": false,
+      "ticket_ok": true,
+      "joint": false
+    },
+    {
+      "id": "03",
+      "raw": "{\"category\":\"technical\",\"ticket\":\"TKT-1200\"}",
+      "ms": 273.6,
+      "input_tokens": 210,
+      "output_tokens": 16,
+      "valid": false,
+      "category_ok": false,
+      "ticket_ok": false,
+      "joint": false
+    },
+    {
+      "id": "04",
+      "raw": "{\"category\":\"technical\",\"ticket\":\"TKT-5109\"}",
+      "ms": 313.2,
+      "input_tokens": 217,
+      "output_tokens": 16,
+      "valid": true,
+      "category_ok": false,
+      "ticket_ok": true,
+      "joint": false
+    },
+    {
+      "id": "05",
+      "raw": "{\"category\":\"technical\",\"ticket\":\"TKT-1200\"}",
+      "ms": 288.7,
+      "input_tokens": 211,
+      "output_tokens": 16,
+      "valid": false,
+      "category_ok": false,
+      "ticket_ok": false,
+      "joint": false
+    },
+    {
+      "id": "06",
+      "raw": "{\"category\":\"technical\",\"ticket\":\"TKT-6220\"}",
+      "ms": 332.3,
+      "input_tokens": 220,
+      "output_tokens": 16,
+      "valid": true,
+      "category_ok": true,
+      "ticket_ok": true,
+      "joint": true
+    },
+    {
+      "id": "07",
+      "raw": "{\"category\":\"billing\",\"ticket\":\"TKT-123456\"}",
+      "ms": 318.8,
+      "input_tokens": 210,
+      "output_tokens": 18,
+      "valid": false,
+      "category_ok": false,
+      "ticket_ok": false,
+      "joint": false
+    },
+    {
+      "id": "08",
+      "raw": "{\"category\":\"technical\",\"ticket\":\"TKT-4088\"}",
+      "ms": 305.8,
+      "input_tokens": 218,
+      "output_tokens": 16,
+      "valid": true,
+      "category_ok": false,
+      "ticket_ok": true,
+      "joint": false
+    },
+    {
+      "id": "09",
+      "raw": "{\"category\":\"technical\",\"ticket\":\"TKT-1200\"}",
+      "ms": 302.9,
+      "input_tokens": 216,
+      "output_tokens": 16,
+      "valid": false,
+      "category_ok": false,
+      "ticket_ok": false,
+      "joint": false
+    },
+    {
+      "id": "10",
+      "raw": "{\"category\":\"technical\",\"ticket\":\"TKT-3011\"}",
+      "ms": 314.4,
+      "input_tokens": 217,
+      "output_tokens": 16,
+      "valid": true,
+      "category_ok": false,
+      "ticket_ok": true,
+      "joint": false
+    },
+    {
+      "id": "11",
+      "raw": "{\"category\":\"technical\",\"ticket\":\"TKT-1200\"}",
+      "ms": 323.0,
+      "input_tokens": 216,
+      "output_tokens": 16,
+      "valid": false,
+      "category_ok": false,
+      "ticket_ok": false,
+      "joint": false
+    },
+    {
+      "id": "12",
+      "raw": "{\"category\":\"technical\",\"ticket\":\"TKT-2468\"}",
+      "ms": 297.9,
+      "input_tokens": 216,
+      "output_tokens": 16,
+      "valid": true,
+      "category_ok": false,
+      "ticket_ok": true,
+      "joint": false
+    }
+  ]
+}

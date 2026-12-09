@@ -1,0 +1,9 @@
+FROM ./qwen.gguf
+TEMPLATE """<|im_start|>user
+{{ .Prompt }}<|im_end|>
+<|im_start|>assistant
+{{ .Response }}<|im_end|>"""
+PARAMETER stop <|im_end|>
+PARAMETER num_ctx 2048
+PARAMETER num_thread 4
+PARAMETER num_gpu 0

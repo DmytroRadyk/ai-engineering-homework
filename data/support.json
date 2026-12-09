@@ -1,0 +1,20 @@
+[
+  ["01","I was charged twice. Ticket TKT-1042.","billing","TKT-1042"],
+  ["02","Password reset email never arrived. Ref TKT-2081.","access","TKT-2081"],
+  ["03","The mobile app crashes on the settings screen.","technical",null],
+  ["04","Please send the invoice for May. Ticket TKT-5109.","billing","TKT-5109"],
+  ["05","My authenticator stopped working after I changed phones.","access",null],
+  ["06","Exporting the report returns HTTP 500. TKT-6220.","technical","TKT-6220"],
+  ["07","Can I request a refund for the renewal?","billing",null],
+  ["08","My account is locked after several login attempts. TKT-4088.","access","TKT-4088"],
+  ["09","Dark mode resets when I restart. Version 2.4.1.","technical",null],
+  ["10","Please add a keyboard shortcut for search. TKT-3011.","other","TKT-3011"],
+  ["11","My card payment failed at checkout. Invoice INV-4321.","billing",null],
+  ["12","Someone changed my recovery email. Ticket TKT-2468.","access","TKT-2468"],
+  ["13","The signup page shows a blank screen on Firefox.","technical",null],
+  ["14","Thanks for the help, everything is working now.","other",null],
+  ["15","The invoice download button returns an error. TKT-9977.","technical","TKT-9977"],
+  ["16","My password reset worked. I am contacting you about a duplicate charge. TKT-1936.","billing","TKT-1936"],
+  ["17","I cannot sign in. Log ID 2219.","access",null],
+  ["18","Is a French interface planned? Reference TKT-8080.","other","TKT-8080"]
+]
