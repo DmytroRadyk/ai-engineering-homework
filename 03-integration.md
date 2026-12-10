@@ -21,6 +21,16 @@
 
 Повні журнали — [HTTP API](results/http-api.json) і [Ollama](results/ollama.json).
 
+## Приклад для показу
+
+Для звернення №01 `I was charged twice. Ticket TKT-1042.` обидва сервіси повернули цей JSON:
+
+```json
+{"category":"technical","ticket":"TKT-1042"}
+```
+
+HTTP API відповів за **316,7 мс**, Ollama — за **303,3 мс**. Обидві відповіді пройшли перевірку формату й правильно скопіювали номер, але віднесли звернення до `technical` замість очікуваної категорії `billing`.
+
 ```bash
 python run_support.py --provider api --url http://127.0.0.1:18061 --model qwen2.5-0.5b --count 12 --out results/http-api.json
 python run_support.py --provider ollama --url http://127.0.0.1:18063 --model qwen2.5-0.5b-homework --count 12 --out results/ollama.json

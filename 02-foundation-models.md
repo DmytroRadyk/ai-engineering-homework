@@ -13,6 +13,18 @@
 
 Сирий вивід і час кожного запиту є у [серії 0,0](results/prompts-v2.json) та [серії 0,7](results/temperature-07.json).
 
+## Приклад для показу
+
+У зверненні №03 користувач повідомляє про збій застосунку без номера заявки.
+
+| Режим | Поле `ticket` у відповіді | Підсумок перевірки |
+|---|---|---|
+| Очікуване значення | `null` | Номер відсутній |
+| Temperature 0,0 | `"TKT-1200"` | Відхилено |
+| Temperature 0,7 | `"TKT-1234"` | Відхилено |
+
+Обидва запуски правильно визначили тему `technical`, але згенерували номери, яких не було у зверненні. Тому приклад не зараховано як повний збіг.
+
 ```bash
 python run_support.py --provider api --url http://127.0.0.1:18061 --model qwen2.5-0.5b --temperature 0 --out results/prompts-v2.json
 python run_support.py --provider api --url http://127.0.0.1:18061 --model qwen2.5-0.5b --temperature 0.7 --out results/temperature-07.json
